@@ -24,3 +24,7 @@
 [submodule ".ai-tools/agent-sprite-forge/upstream"]
 	path = .ai-tools/agent-sprite-forge/upstream
 	url = https://github.com/0x0funky/agent-sprite-forge.git
+
+[submodule ".ai-tools/img2threejs/upstream"]
+	path = .ai-tools/img2threejs/upstream
+	url = https://github.com/img2threejs/img2threejs.git
